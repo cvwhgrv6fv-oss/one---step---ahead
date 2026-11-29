@@ -112,7 +112,7 @@ if st.button("🚀 Есептеу және ЖИ талдауын алу", type="
                 """
                 with st.spinner("ЖИ нәтижені талдап жатыр..."):
                     response = client.models.generate_content(
-                        model="gemini-3.8-flash",
+                        model="gemini-3.5-flash-lite",
                         contents=prompt
                     )
                     st.markdown(response.text)
