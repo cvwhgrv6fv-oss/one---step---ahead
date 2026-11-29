@@ -11,7 +11,7 @@ st.markdown("Құрылыс материалдарының жылу өткізг
 # Бүйірлік панель: API кілт және ғимарат параметрлері
 with st.sidebar:
     st.header("⚙️ Баптаулар")
-    api_key = st.text_input("Gemini API кілтін енгізіңіз:", type="password")
+    api_key = st.secrets.get("GEMINI_API_KEY") or st.text_input("Gemini API кілтін енгізіңіз:", type="password")
     st.info("API кілтті Google AI Studio сайтынан тегін алуға болады.")
     
     st.header("📍 Ғимарат параметрлері")
